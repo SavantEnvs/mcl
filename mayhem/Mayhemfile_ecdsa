@@ -1,0 +1,6 @@
+project: savantenvs/mcl
+target: ecdsa
+cmds:
+  - cmd: /mayhem/fuzz_ecdsa
+    libfuzzer: true
+    timeout: 30

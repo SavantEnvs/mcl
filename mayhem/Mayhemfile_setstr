@@ -1,0 +1,6 @@
+project: savantenvs/mcl
+target: setstr
+cmds:
+  - cmd: /mayhem/fuzz_setstr
+    libfuzzer: true
+    timeout: 30

@@ -1,0 +1,9 @@
+project: savantenvs/mcl
+target: bn254
+cmds:
+  - cmd: /mayhem/fuzz_bn254
+    libfuzzer: true
+    timeout: 30
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bn254/testsuite

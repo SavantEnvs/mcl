@@ -1,0 +1,9 @@
+project: savantenvs/mcl
+target: she
+cmds:
+  - cmd: /mayhem/fuzz_she
+    libfuzzer: true
+    timeout: 30
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/she/testsuite

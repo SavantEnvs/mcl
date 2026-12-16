@@ -1,0 +1,9 @@
+project: savantenvs/mcl
+target: hash-to-curve
+cmds:
+  - cmd: /mayhem/fuzz_hash_to_curve
+    libfuzzer: true
+    timeout: 30
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hash-to-curve/testsuite

@@ -1,0 +1,6 @@
+project: savantenvs/mcl
+target: vint
+cmds:
+  - cmd: /mayhem/fuzz_vint
+    libfuzzer: true
+    timeout: 30

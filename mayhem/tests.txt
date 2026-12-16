@@ -1,0 +1,30 @@
+fp_test
+ec_test
+msm_par_test
+fp_util_test
+window_method_test
+elgamal_test
+fp_tower_test
+gmp_test
+bn_test
+glv_test
+paillier_test
+she_test
+vint_test
+conversion_test
+aggregate_sig_test
+array_test
+sigma_protocol_test
+modp_test 16
+ecdsa_test
+mul_test
+bint_test
+low_func_test 16
+bn_c384_256_test
+she_c384_256_test
+bbs_test
+bls12_test
+mapto_wb19_test
+invmod_test
+mont_fp_test
+ecdsa_c_test

@@ -1,0 +1,6 @@
+project: savantenvs/mcl
+target: elgamal
+cmds:
+  - cmd: /mayhem/fuzz_elgamal
+    libfuzzer: true
+    timeout: 30
